@@ -8,7 +8,7 @@ public class Main {
         Scanner sc = new Scanner(System.in);
         ArrayList<Conta> contas = new ArrayList<>();
 
-        System.out.println("Bem-vind@ ao Banco ");
+        System.out.println("Bem-vind@ ao Banco Buzz");
         
         int opcao = 0;
 
